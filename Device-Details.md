@@ -3,4 +3,4 @@ This page provides extra information about certain devices that may be helpful w
 ## Dimmer Light Switches
 | Model/Manufacturer  | On/Off Control DPS | Brightness Control DPS | Minimum Brightness Value | Maximum Brightness Value |
 | ------------------- | ------------------ | ---------------------- | ------------------------ | ------------------------ |
-| ceSmart  | 1 | 3 | 0 | 255 |
+| ceSmart  | 1 | 3 | 1 | 255 |

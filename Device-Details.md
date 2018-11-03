@@ -4,19 +4,19 @@ This page provides extra information about certain devices that may be helpful w
 
 Sample Dimmer config, please substitute values from table as needed
 
-```
+```javascript
 {
-      "name": "Outside Office",
-      "id": "XXXX",
-      "key": "XXXXX",
-      "type": "dimmer",
-	"options": {
-        "dpsOn": X,
-        "dpsBright": X,
-        "minVal": X,
-        "maxVal": X
-      }
-    }
+  "name": "Outside Office",
+  "id": "XXXX",
+  "key": "XXXXX",
+  "type": "dimmer",
+  "options": {
+    "dpsOn": <X>,
+    "dpsBright": <X>,
+    "minVal": <X>,
+    "maxVal": <X>
+  }
+}
 ```
 
 | Model/Manufacturer  | On/Off Control DPS | Brightness Control DPS | Minimum Brightness Value | Maximum Brightness Value |

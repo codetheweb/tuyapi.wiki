@@ -42,6 +42,14 @@ Devices send a UDP packet at a regular interval to the network's broadcast addre
 
 Get requests are not encoded.  Set requests, however, are required to be encoded.
 
+- Prefix: `0x000055aa00000000000000`
+- Command byte (32 bits): refer to table
+- Payload length (32 bits): length of (encoded) payload
+- Payload: the actual data
+- CRC (32 bits): the payload checksum. Devices don't seem to care about this, so it's possible to just use `0x00000000`.
+- Suffix: `0x0000aa55`
+
+
 ```c
 {
   int32_t prefix

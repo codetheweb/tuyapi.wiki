@@ -40,12 +40,14 @@ Devices send a UDP packet at a regular interval to the network's broadcast addre
 
 ## Packet Details
 
-Get requests are not encoded.  Set requests, however, are required to be encoded.
+Get requests are not encrypted.  Set requests, however, are required to be encrypted.
 
-- Prefix: `0x000055aa00000000000000`
+- Prefix: `0x000055aa`
+- Sequence number (32 bits): device will return the same sequence number passed to it in the command
 - Command byte (32 bits): refer to table
-- Payload length (32 bits): length of (encoded) payload
-- Payload: the actual data
+- Payload length (32 bits): byte count of the remainder of the frame
+- Return code (32 bits): only present in responses from the device, non-zero indicates an error
+- Payload: the actual data (potentially encrypted)
 - CRC (32 bits): the payload checksum. Devices don't seem to care about this, so it's possible to just use `0x00000000`.
 - Suffix: `0x0000aa55`
 
@@ -53,10 +55,10 @@ Get requests are not encoded.  Set requests, however, are required to be encoded
 ```c
 {
   int32_t prefix
-  int32_t version // reasonable assumption
-  int32_t command // probably, though likely multiple fields here
-  int32_t payloadSize // a 32bit payload is potentially huge, so there could be other fields here
-  char[] payload
+  int32_t sequence // pass a unique number to the device and it will be included in the response
+  int32_t command
+  int32_t payloadSize // byte count from this point forward
+  char[] payload // if receiving from the device, the first four bytes are the return code
   int32_t crc // everything through the payload, be sure to include the prefix
   int32_t suffix // essentially the marker to know that we can consider parsing another message
 }

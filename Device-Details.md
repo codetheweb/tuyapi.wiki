@@ -28,7 +28,7 @@ Sample Dimmer config, please substitute values from table as needed
 
 | Key | Value | Remarks |
 |-----------------------------|-----------------------------|-----------------------------|
-| Model/Manufacturer | Eurom Drybest 30/40 | Remarks |
+| Model/Manufacturer | Eurom Drybest 30/40 | 30 and 40 are identical except for their dehumidifying power |
 | On/Off DPS | 1 |
 | Mode DPS | 2 (1: dehumidify, 2: laundry, 3: fan) |
 | Humidity measurement | 3 |

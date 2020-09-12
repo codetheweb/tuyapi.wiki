@@ -30,13 +30,13 @@ Sample Dimmer config, please substitute values from table as needed
 |-----------------------------|-----------------------------|-----------------------------|
 | Model/Manufacturer | Eurom Drybest 30/40 | 30 and 40 are identical except for their dehumidifying power |
 | On/Off DPS | 1 |
-| Mode DPS | 2 (1: dehumidify, 2: laundry, 3: fan) |
+| Mode DPS | 2  | 1: dehumidify, 2: laundry, 3: fan |
 | Humidity measurement | 3 |
 | Humidity setting | 4 | >= 30, <= 80 step size 5 |
-| Fan speed | 6 (1: low, 2: high) |
+| Fan speed | 6 | 1: low, 2: high |
 | Child lock | 7 |
 | Fan swing | 8 |
-| Water tank status | 11 (0: ok, 1: tank full, 2: tank removed)
+| Water tank status | 11 | 0: ok, 1: tank full, 2: tank removed |
 | Timer (in hours) | 106 |
 | Pump | 107 |
 | Defrosting | 108 |

@@ -26,13 +26,13 @@ Sample Dimmer config, please substitute values from table as needed
 
 ## Dehumidifiers
 
-| Key | Value |
-|-----------------------------|-----------------------------|
-| Model/Manufacturer | Eurom Drybest 30/40 |
+| Key | Value | Remarks |
+|-----------------------------|-----------------------------|-----------------------------|
+| Model/Manufacturer | Eurom Drybest 30/40 | Remarks |
 | On/Off DPS | 1 |
 | Mode DPS | 2 (1: dehumidify, 2: laundry, 3: fan) |
 | Humidity measurement | 3 |
-| Humidity setting | 4 |
+| Humidity setting | 4 | >= 30, <= 80 step size 5 |
 | Fan speed | 6 (1: low, 2: high) |
 | Child lock | 7 |
 | Fan swing | 8 |

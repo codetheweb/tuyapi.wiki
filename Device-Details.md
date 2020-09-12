@@ -22,3 +22,20 @@ Sample Dimmer config, please substitute values from table as needed
 | Model/Manufacturer  | On/Off Control DPS | Brightness Control DPS | Minimum Brightness Value | Maximum Brightness Value |
 | ------------------- | ------------------ | ---------------------- | ------------------------ | ------------------------ |
 | ceSmart WIFI Dimmer | 1 | 3 | 1 | 255 |
+
+
+## Dehumidifiers
+
+| Model/Manufacturer | Eurom Drybest 30/40 |
+| On/Off DPS | 1 |
+| Mode DPS | 2 (1: dehumidify, 2: laundry, 3: fan) |
+| Humidity measurement | 3 |
+| Humidity setting | 4 |
+| Fan speed | 6 (1: low, 2: high) |
+| Child lock | 7 |
+| Fan swing | 8 |
+| Water tank status | 11 (0: ok, 1: tank full, 2: tank removed)
+| Timer (in hours) | 106 |
+| Pump | 107 |
+| Defrosting | 108 |
+| Temperature measurement | 110 |

@@ -37,7 +37,7 @@ Sample Dimmer config, please substitute values from table as needed
 | Child lock | 7 |
 | Fan swing | 8 |
 | Water tank status | 11 | 0: ok, 1: tank full, 2: tank removed |
-| Timer (in hours) | 106 |
+| Timer | 106 | >= 0, <= 24 step size 1 |
 | Pump | 107 |
 | Defrosting | 108 |
 | Temperature measurement | 110 |
